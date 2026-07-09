@@ -3,7 +3,7 @@ import requests
 import random
 import os
 
-BASE_URL = "https://recipe-gen-6xwa.onrender.com"
+BASE_URL = "https://recipe-gen-6xwa.onrender.com/chat"
 
 # ---- Surprise Me data pool ----
 SURPRISE_OPTIONS = [
